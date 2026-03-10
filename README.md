@@ -1,0 +1,2 @@
+# Kommz-Gamer
+MAJ + CHANGELOG
